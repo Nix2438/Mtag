@@ -16,22 +16,7 @@ import {
   IonRouterLink,
 } from '@ionic/angular';
 import { addIcons } from 'ionicons';
-import {
-  mailOutline,
-  mailSharp,
-  paperPlaneOutline,
-  paperPlaneSharp,
-  heartOutline,
-  heartSharp,
-  archiveOutline,
-  archiveSharp,
-  trashOutline,
-  trashSharp,
-  warningOutline,
-  warningSharp,
-  bookmarkOutline,
-  bookmarkSharp,
-} from 'ionicons/icons';
+import { mapOutline, mapSharp, timeOutline, timeSharp } from 'ionicons/icons';
 
 @Component({
   selector: 'app-root',
@@ -57,25 +42,10 @@ import {
 })
 export class AppComponent {
   protected readonly appPages = [
-    { title: 'Carte', url: '/home/Carte', icon: 'carte' },
-    { title: 'Horaires', url: '/home/Horaires', icon: 'horloge' },
+    { title: 'Carte', url: '/carte', icon: 'map' },
+    { title: 'Horaires', url: '/horaires', icon: 'time' },
   ];
-    constructor() {
-    addIcons({
-      mailOutline,
-      mailSharp,
-      paperPlaneOutline,
-      paperPlaneSharp,
-      heartOutline,
-      heartSharp,
-      archiveOutline,
-      archiveSharp,
-      trashOutline,
-      trashSharp,
-      warningOutline,
-      warningSharp,
-      bookmarkOutline,
-      bookmarkSharp,
-    });
+  constructor() {
+    addIcons({ mapOutline, mapSharp, timeOutline, timeSharp });
   }
 }
